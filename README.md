@@ -340,6 +340,7 @@ Esta lista será constantemente atualizada, e você também pode contribuir.
 - https://github.com/quozd/awesome-dotnet - Estudos de algoritmos
 - https://rapidapi.com/hub - Lista de APIs para realização de testes
 - https://goonlinetools.com/pt - Seu online Toolkit
+- https://freellmapihub.com - Lista aberta (MIT) de APIs de LLM com plano gratuito ou créditos de teste, com limites e se pedem cartão; site e API JSON gratuitos, sem conta
 
 ### :open_file_folder: APIs
 - https://github.com/TelegramBots/Telegram.Bot
