@@ -335,6 +335,7 @@ Esta lista será constantemente atualizada, e você também pode contribuir.
 - https://jwt.io: Ferramenta para validar o token JWT
 - https://jsonformatter.curiousconcept.com: Ferramenta para validar e formatar o JSON
 - https://bestjson.com/ - Ferramentas gratuitas para formatar, validar e comparar JSON no navegador, sem enviar os dados de entrada a um servidor de conversão.
+- https://kunavo.com/tools/api-error-diagnoser - Ferramenta gratuita para analisar erros JSON e eventos SSE de APIs de IA no navegador, sem cadastro e sem enviar requisições.
 - https://onlinexmltools.com - Ferramenta para validar, formatar e converter objetos para XML
 - https://www.dofactory.com - Design Patterns, Code Standard e Exemplos de código
 - https://github.com/quozd/awesome-dotnet - Estudos de algoritmos
