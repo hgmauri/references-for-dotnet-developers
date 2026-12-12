@@ -340,6 +340,7 @@ Esta lista será constantemente atualizada, e você também pode contribuir.
 - https://github.com/quozd/awesome-dotnet - Estudos de algoritmos
 - https://rapidapi.com/hub - Lista de APIs para realização de testes
 - https://goonlinetools.com/pt - Seu online Toolkit
+- https://codigoaoponto.com/ferramentas - Geradores e validadores de CPF, CNPJ, RG e CNH, cartão de crédito para teste, decodificador de JWT, testador de regex e formatador de JSON
 
 ### :open_file_folder: APIs
 - https://github.com/TelegramBots/Telegram.Bot
